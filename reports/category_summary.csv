@@ -1,0 +1,7 @@
+reported_category,claim_count,total_incurred,avg_severity,outstanding_reserves,review_count
+unclassified,1193,44840846.06,37586.63,9283824.66,1193
+intersection,341,16563254.08,48572.59,3726701.34,227
+rollover,38,3050581.04,80278.45,429891.53,33
+backing,289,2697038.29,9332.31,478759.78,133
+lane_change,113,2148786.04,19015.81,369100.29,35
+rear_end,28,1301985.19,46499.47,46047.24,28

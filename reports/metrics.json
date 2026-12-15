@@ -1,0 +1,13 @@
+{
+  "train_rows": 5793,
+  "holdout_rows": 1570,
+  "scoring_rows": 2002,
+  "train_rows_removed_exact_overlap": 635,
+  "accuracy": 0.7050955414012738,
+  "macro_f1": 0.7003084609672324,
+  "rule_baseline_accuracy": 0.564968152866242,
+  "rule_baseline_macro_f1": 0.755867469258971,
+  "review_threshold": 0.54,
+  "holdout_auto_classification_coverage": 0.5853503184713376,
+  "holdout_accepted_accuracy": 1.0
+}

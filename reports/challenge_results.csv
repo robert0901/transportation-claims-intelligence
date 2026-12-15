@@ -1,0 +1,15 @@
+narrative,expected,prediction,model_score,accepted,reported_category,outcome
+Unit was stationary at a light when struck from behind.,rear_end,rear_end,0.4186366584922706,False,unclassified,unnecessary_abstention
+Insd failed to brake and hit the car directly in front.,rear_end,intersection,0.6388273121368527,True,intersection,incorrect_acceptance
+CMV moved into occupied adjacent lane.,lane_change,lane_change,0.9562873545280696,True,lane_change,correct_classification
+Driver merged right and clipped passing automobile.,lane_change,lane_change,0.4220000986708853,False,unclassified,unnecessary_abstention
+Insured proceeded through red signal and hit cross traffic.,intersection,intersection,0.9893603799557252,True,intersection,correct_classification
+Collision occurred during an unprotected left turn.,intersection,intersection,0.8376926456614227,True,intersection,correct_classification
+Unit was backing toward warehouse and hit a post.,backing,backing,0.8761500729873384,True,backing,correct_classification
+Drv was reversing out of delivery bay when contact occurred.,backing,backing,0.7421780542631123,True,backing,correct_classification
+Trailer lost stability on bend and came to rest on its side.,rollover,rollover,0.8088738040427599,True,rollover,correct_classification
+CMV flipped over while navigating highway curve.,rollover,rollover,0.8365207125380143,True,rollover,correct_classification
+Loss reported by dispatch. Circumstances unknown.,ambiguous,lane_change,0.23201611796863128,False,unclassified,appropriate_abstention
+Vehicle damage reported. Investigation pending.,ambiguous,lane_change,0.3285459142239937,False,unclassified,appropriate_abstention
+Accident occurred during delivery. No further details.,ambiguous,backing,0.37457682770637374,False,unclassified,appropriate_abstention
+Insured vehicle involved in collision. Report pending.,ambiguous,intersection,0.5267383982475671,False,unclassified,appropriate_abstention

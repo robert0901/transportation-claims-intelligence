@@ -1,0 +1,6 @@
+,backing,intersection,lane_change,rear_end,rollover
+backing,111,9,0,151,0
+intersection,0,124,169,25,0
+lane_change,0,26,290,52,0
+rear_end,0,16,0,485,0
+rollover,0,4,0,11,97
